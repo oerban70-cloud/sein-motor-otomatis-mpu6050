@@ -12,7 +12,7 @@ belok yang terdeteksi (misalnya tombol tertekan tidak sengaja), sein
 tetap mati sendiri sebagai pengaman.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/aagfCAbnmRA
 
 ## Komponen
 
